@@ -2,7 +2,7 @@
 
 *Last updated: 19 December 2026*
 
-Kinglet is a game by Small Hours Software. This policy covers the Kinglet app on Google Play.
+Kinglet is a game by MysticScottie Dev. This policy covers the Kinglet app on Google Play.
 
 ## In short
 
@@ -19,7 +19,7 @@ Kinglet uses the Google Mobile Ads SDK (AdMob) to show ads: optional ones that g
 - how you interact with the ads and the app (for example app launches and ad taps)
 - diagnostic information such as crashes, app launch time and energy use
 
-This data is used to choose and show ads, measure them, and prevent fraud. It is encrypted on its way to Google. Small Hours Software does not receive it in a form that identifies you.
+This data is used to choose and show ads, measure them, and prevent fraud. It is encrypted on its way to Google. MysticScottie Dev does not receive it in a form that identifies you.
 
 More about this: [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites) and [Google's privacy policy](https://policies.google.com/privacy).
 
